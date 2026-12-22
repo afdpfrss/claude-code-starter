@@ -111,4 +111,4 @@ API: `GET /memos` / `POST /memos` / `GET /memos/:id` / `DELETE /memos/:id`(Node 
 
 ご依頼は、クラウドワークス / ランサーズ / ココナラの Suno12 までお願いします。
 
-ライセンス: MIT
+ライセンス: 閲覧のみ・無断利用禁止(`LICENSE` を参照)

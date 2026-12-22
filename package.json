@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-starter",
+  "version": "1.0.0",
+  "description": "Claude Code 導入テンプレート(サンプルアプリ: メモ API)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "test": "node --test \"test/**/*.test.ts\" \".claude/hooks/*.test.mjs\"",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "prettier": "^3.3.0",
+    "typescript": "^5.6.0"
+  }
+}
